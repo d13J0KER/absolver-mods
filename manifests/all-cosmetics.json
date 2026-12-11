@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "all-cosmetics",
   "name": "All Cosmetics Mod",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "author": "J0KER",
   "description": "All Cosmetics -- All cosmetics in one mod",
-  "changelog": "Various bug and clipping fixes. Added two new masks.",
-  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/all-cosmetics-v2.0.3/all-cosmetics.zip",
-  "sha256": "9a8ee6677d871eee450bfcaefc92fdafb3ee84f7ee8a7d6de2154ef7ce9d07fe",
-  "size": 439270544,
+  "changelog": "Hotfix for Pilgrims Elbows",
+  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/all-cosmetics-v2.0.4/all-cosmetics.zip",
+  "sha256": "37f5b71d750ade3f91a8428a608819e4acfd435f92b8fac0c9afc653733f74f4",
+  "size": 439270485,
   "requires": [],
   "incompatible_with": []
 }
