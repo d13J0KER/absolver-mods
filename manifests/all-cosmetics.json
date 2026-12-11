@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "all-cosmetics",
   "name": "All Cosmetics Mod",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "author": "J0KER",
   "description": "All Cosmetics -- All cosmetics in one mod",
-  "changelog": "Minor fix for compatibility with new REDUX versions; hotfix for a few items",
-  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/all-cosmetics-v2.0.2/all-cosmetics.zip",
-  "sha256": "7689d1a5962df07d99df7cb321eb6bbe35e41ba06c2c14dcdbd6dcda27c24549",
-  "size": 407085069,
+  "changelog": "Various bug and clipping fixes. Added two new masks.",
+  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/all-cosmetics-v2.0.3/all-cosmetics.zip",
+  "sha256": "9a8ee6677d871eee450bfcaefc92fdafb3ee84f7ee8a7d6de2154ef7ce9d07fe",
+  "size": 439270544,
   "requires": [],
   "incompatible_with": []
 }
