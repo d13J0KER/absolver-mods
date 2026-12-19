@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "all-cosmetics",
   "name": "All Cosmetics Mod",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "author": "J0KER",
   "description": "All Cosmetics -- All cosmetics in one mod",
-  "changelog": "Added hoodie + Elder Guide Santa",
-  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/all-cosmetics-v2.0.5/all-cosmetics.zip",
-  "sha256": "e05fdefe2750704c630293321f299960c66ba9686695e3f8278d5d0e5c317595",
-  "size": 457149126,
+  "changelog": "Fixed some clipping issues on Hoodie; fixed material issues on Metal Face Mask",
+  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/all-cosmetics-v2.0.6/all-cosmetics.zip",
+  "sha256": "6b0a15d933ea0ab66e7632540ac69e6557d58ed4df89b2168025bd1301a9d9f2",
+  "size": 457220103,
   "requires": [],
   "incompatible_with": []
 }
